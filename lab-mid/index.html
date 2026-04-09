@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskTracker</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>📊 TaskTracker</h1>
+            <button id="modeToggle" class="mode-btn">🌙</button>
+        </header>
+
+        <!-- Input Section -->
+        <section class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <input type="date" id="dateInput">
+            <button id="addBtn">Add</button>
+        </section>
+
+        <!-- Search -->
+        <section>
+            <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+        </section>
+
+        <!-- Progress Bar -->
+        <section class="progress-section">
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </section>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+
+        <!-- Stats -->
+        <section class="stats">
+            <p>Total: <span id="total">0</span></p>
+            <p>Completed: <span id="completed">0</span></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

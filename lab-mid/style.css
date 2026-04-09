@@ -1,0 +1,122 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #1e1e1e;
+    color: white;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.dark .container {
+    background: #2c2c2c;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mode-btn {
+    background: black;
+    color: white;
+    border-radius: 5px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.input-section {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+input {
+    padding: 10px;
+    flex: 1;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#searchInput {
+    width: 100%;
+    margin-top: 10px;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    background: #f1f1f1;
+    margin: 8px 0;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 6px;
+    align-items: center;
+}
+
+.dark li {
+    background: #444;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li div button {
+    margin-left: 5px;
+    padding: 5px 8px;
+}
+
+.progress-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#progress {
+    height: 10px;
+    background: green;
+    width: 0%;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.stats {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
